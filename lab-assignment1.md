@@ -1,7 +1,7 @@
 **# LAB ASSIGNMENT 1**
 
 ### Author
-Name-Sulochana Rani Mulpuri
+Name## -Sulochana Rani Mulpuri
 Class id-31
 Umkc mail-srmvb4@mail.umkc.edu
 
