@@ -9,6 +9,17 @@ Deadline- 2/2/2018
 ***
 
 **LabAssignment Tasks**
+objective:To perform all the basic python operations.
+
+Features:
+
+    1. Proper indentation
+
+    2. Easy understanding
+
+    3. Loops
+
+    4. Usage of inbuilt keywords
 
 **Task 1**
 
@@ -133,6 +144,12 @@ I have created two lists python and mobileapplication. Using intersection functi
 
 References:
 w3schools
+
+
+**# Deployment:** 
+Code has executed in IDE pycharm environment using Python 3 language by creating folder which has all the pycharm files with .py extension
+
+**# limitation**:version compatibility.
 
 source code link:
 
