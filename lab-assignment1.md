@@ -120,7 +120,7 @@ _Configuration_:  Pycharm , python 3.6.4
 
 _Input and Output:_
 
-given input as sulochana as it is against the rules mentioned above it will print invalid password.
+given input as two lists ,the people who are present in both classes vinay,snepi are printed as well as the students who are not common also got printed
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/seventh.PNG)
 
 
