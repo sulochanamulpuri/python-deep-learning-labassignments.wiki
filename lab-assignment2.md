@@ -37,7 +37,7 @@ _Code snippet:_
 
 Here, we are using dictionary d where the book name is 'key' and price is the value.And from the user the range of input is taken .For loop is used and find out the keys i.e books which are in the range specified by the user.The result key will be added to the list using append function and list is printed.
 
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/Capture.PNG](1st)
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/Capture.PNG]
 
 References:
 stackoverflow
@@ -83,8 +83,8 @@ d)Exit:
 d
 Process finished with exit code 0
 
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/22.PNG](1st)
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/23.PNG](1st)
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/22.PNG]
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/23.PNG]
 
 _Code snippet:_
 
@@ -95,7 +95,7 @@ in choice b i have used for loop to go through the contacts and print the name a
 in c i used for loop to go through the index of the contact where i want to edit my number and printed.
 in d it is exit to get out.
 
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/21.PNG](1st)
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/21.PNG]
 
 
 References:
@@ -120,18 +120,17 @@ I have created classes and followed all prerequisites and instatiated them ,firs
 Age?21 and again Enter the Name:sulochana
 Age?21 along with Enter the Roll Number:16251248 as Student class inherits the properties of person class. and as i given average as 75 grade is c will be printed .
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab1/documentation/34.PNG)
 
-
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/34.PNG]
 
 _Code snippet:_
 
 I have created 5  classes namely system,person, student which is a inherited class from person ,gradstudent again inherited from student which shows multilevel inheritence,grades which is a multiple inheritance from system and student.I have used all the prereqs and i highlighted them and described them in the below screenshots.
 
 
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/3.PNG](1st)
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/32.PNG](1st)
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/33.PNG](1st)
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/3.PNG]
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/32.PNG]
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/33.PNG]
 
 
 References:
@@ -147,14 +146,14 @@ randomly it will generate vector of size 15 here
 Original array: [ 8  8 23  8 16 14 19 20  6 12  9 11  0 20 14]
 Most Frequent item in the list:
 8
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/42.PNG](1st)
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/42.PNG]
 
 
 _Code snippet:_
 
 I have imported numpy package and using random.randint i generated random integers in the range 0-25.Used for bincount function to get value which is used to Count number of occurrences of each value in array of non-negative int  in the vector and used argmax to get the value having highest bincount which means occured more times and printed it. 
 
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/4.PNG](1st)
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/3.PNG][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/4.PNG](1st)
 
 
 References:
