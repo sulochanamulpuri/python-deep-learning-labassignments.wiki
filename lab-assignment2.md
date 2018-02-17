@@ -132,8 +132,8 @@ in c i used for loop to go through the index of the contact where i want to edit
 
 in d it is exit to get out.
 
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/21.PNG]
 
+![3rd](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/21.PNG)
 
 References:
 w3
@@ -161,17 +161,17 @@ Age?21 and again Enter the Name:sulochana
 Age?21 along with Enter the Roll Number:16251248 as Student class inherits the properties of person class. and as i given 
 average as 75 grade is c will be printed .
 
-
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/34.PNG]
+![4th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/34.PNG)
 
 _Code snippet:_
 
 I have created 5  classes namely system,person, student which is a inherited class from person ,gradstudent again inherited from student which shows multilevel inheritence,grades which is a multiple inheritance from system and student.I have used all the prereqs and i highlighted them and described them in the below screenshots.
 
+![5th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/3.PNG)
 
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/3.PNG]
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/32.PNG]
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/33.PNG]
+![6th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/32.PNG)
+
+![7th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/33.PNG)
 
 
 References:
