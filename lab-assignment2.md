@@ -12,7 +12,7 @@ Deadline- 2/16/2018
 
 **LabAssignment Tasks**
 
-objective:To perform all the basic python operations.
+objective:To perform all the basic python operations and use sets,dictionaries,classes.
 
 Features:
 
@@ -83,6 +83,7 @@ b)Display contact by number
 c)Edit contact by name 
 
 d)Exit:
+
  a
 
 Enter the name: sulochana
@@ -96,6 +97,7 @@ b)Display contact by number
 c)Edit contact by name 
 
 d)Exit: 
+
 c
 
 Enter the name: sulochana
@@ -110,12 +112,13 @@ b)Display contact by number
 c)Edit contact by name 
 
 d)Exit:
+
 d
 
 Process finished with exit code 0
 
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/22.PNG]
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/23.PNG]
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/22.PNG)
+![2nd](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/23.PNG)
 
 _Code snippet:_
 
