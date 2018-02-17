@@ -29,7 +29,7 @@ _Input and Output:_
 
 given input as lower range to 10 and upper range to 30 
 output will be the books in the range of 10 and 30 ,i.e here it is python and c
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.PNG](1st)
+[1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.PNG)
 
 
 
