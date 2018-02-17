@@ -190,14 +190,14 @@ Original array: [ 8  8 23  8 16 14 19 20  6 12  9 11  0 20 14]
 Most Frequent item in the list:
 8
 
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/42.PNG]
+![5th][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/42.PNG]
 
 
 _Code snippet:_
 
 I have imported numpy package and using random.randint i generated random integers in the range 0-25.Used for bincount function to get value which is used to Count number of occurrences of each value in array of non-negative int  in the vector and used argmax to get the value having highest bincount which means occured more times and printed it. 
 
-![][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/3.PNG][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/4.PNG](1st)
+![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/4.PNG](1st)
 
 
 References:
