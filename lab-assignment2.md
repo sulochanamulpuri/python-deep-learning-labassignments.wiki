@@ -37,7 +37,7 @@ _Code snippet:_
 
 Here, we are using dictionary d where the book name is 'key' and price is the value.And from the user the range of input is taken .For loop is used and find out the keys i.e books which are in the range specified by the user.The result key will be added to the list using append function and list is printed.
 
-![1st][https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/Capture.PNG]
+![](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.PNG)
 
 References:
 stackoverflow
