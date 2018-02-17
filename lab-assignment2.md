@@ -29,7 +29,7 @@ _Input and Output:_
 
 given input as lower range to 10 and upper range to 30 
 output will be the books in the range of 10 and 30 ,i.e here it is python and c
-[1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.PNG)
+![](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.PNG)
 
 
 
@@ -37,7 +37,7 @@ _Code snippet:_
 
 Here, we are using dictionary d where the book name is 'key' and price is the value.And from the user the range of input is taken .For loop is used and find out the keys i.e books which are in the range specified by the user.The result key will be added to the list using append function and list is printed.
 
-![](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.PNG)
+![](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/Capture.PNG)
 
 References:
 stackoverflow
