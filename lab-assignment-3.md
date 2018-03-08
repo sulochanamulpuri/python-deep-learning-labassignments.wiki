@@ -78,7 +78,7 @@ _Code snippet:_
 
 i have implemented everything as i mentioned in my objective.first of all i imported the packages, then imported dataset iris then split the testing data,and training data.Then i fit the svm to the training set. And then predicted the test results.Plotted the accuracy of linear model and rbf.
 
-![3rd](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/2.PNG)
+![3rd](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/2.1.PNG)
 
 References:
 w3
@@ -99,13 +99,14 @@ _Input and Output:_
 
 output is lemmetised words,Bigrams,top 5 bigrams, concatinated bigrams 
 
-![4th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/3.2.PNG)
+![4th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/3.3.PNG)
 
 _Code snippet:_
 
 I have read the data from input.txt file.Then done tokenization ,lemmetization is done on that tokenized words using WordNet Lemmatizer function.Found the bigrams from the tokenised words using ngrams function and giving the value as 2.Using FreqDist calculated the 5 most common bigrams,Using for loop i concatinated all of those.
 
 ![5th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/3.1.PNG)
+![5th](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/3.2.PNG)
 
 
 References:
