@@ -1,4 +1,4 @@
-**# LAB ASSIGNMENT 2**
+**# LAB ASSIGNMENT 3**
 
 ### Author
 Name## -Sulochana Rani Mulpuri
@@ -7,7 +7,7 @@ Class id-31
 
 Umkc mail-srmvb4@mail.umkc.edu
 
-Deadline- 2/16/2018
+Deadline- 3/7/2018
 ***
 
 **LabAssignment Tasks**
@@ -72,13 +72,13 @@ Accuracy of rbf kernal is 1
 
 so for my data set rbf kernal is best.
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.2.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/2.2.PNG)
 
 _Code snippet:_
 
 i have implemented everything as i mentioned in my objective.first of all i imported the packages, then imported dataset iris then split the testing data,and training data.Then i fit the svm to the training set. And then predicted the test results.Plotted the accuracy of linear model and rbf.
 
-![3rd](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab2/documentation/2.1.PNG)
+![3rd](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/lab3/documentation/2.PNG)
 
 References:
 w3
