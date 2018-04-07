@@ -53,6 +53,23 @@ I create the loss function and optimizer for the logistic regression. The loss f
 Output will be
 
 
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture.PNG)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture1.PNG)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture3.PNG)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture4.PNG)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/output.PNG)
+
+
+
+
+
+
+
+
 
 # Conclusion
 
