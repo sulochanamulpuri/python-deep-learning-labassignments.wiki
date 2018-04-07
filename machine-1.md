@@ -1,14 +1,22 @@
-****Introduction
+# Introduction
+
+
 To know how to implement logistic regression with a new dataset,and need to show the graph in tensorflow.
 
-***Objectives
+# Objectives
+
+
 The target for this lab is for us to figure out how to utilize logistic regression in Tensorflow
 
-****Methods
+# Methods
+
+
 
 I pick IRIS dataset from sklean. I will utilize pandas dataframe to set up the IRIS information I stack from sklean. At that point I will extricate the two features and marks out from dataframe. To make calculation simpler, I utilize one hot encoding for the two features and names. To test the accuracy of the model, I split the information into training and testing datasets. Now, I complete the data preparation phase. At that point I build the model with logistic regression. Then calculated loss function. . So as to enhance the model, I likewise create the optimizer with gradient descent and  to limit the loss. Now, both the data and model are prepared to be utilized. At that point I make a TensorFlow session to prepare the logistic regression show with preparing data at that point test the exactness of the prepared model against the testing information
 
-****Workflow
+# Workflow
+
+
 Preparing the data.
 Extracting the labels and feautures
 One hot encoding
@@ -19,12 +27,17 @@ Figure the accuracy of the model against testing information
 The dataset I use for this lab is IRIS dataset from sklean. This dataset contains 3 one of a kind sorts of irises' petal and sepal length (more data on this dataset).
 
 
-Parameters
+# Parameters
+
+
+
 Number of execution: 120 (the size of the dataset)
 Learning rate for optimizer: 0.002
 
 
-****Evaluation
+# Evaluation
+
+
 
 loaded iris dataset ,and converted into dataframe
 
@@ -41,5 +54,7 @@ Output will be
 
 
 
-***Conclusion
+# Conclusion
+
+
 The accuracy is 0.93 , which is very high ,this means we can accurately calculate the features and labels.
