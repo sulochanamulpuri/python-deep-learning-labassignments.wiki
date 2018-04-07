@@ -61,7 +61,7 @@ Output will be
 
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture4.PNG)
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/output.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/output.png)
 
 
 
