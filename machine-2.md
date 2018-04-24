@@ -1,6 +1,6 @@
 # Introduction
 
-Implement the Text classification with CNN model with new data sets (against 5 datasets).
+Implement the Text classification with CNN model with new data sets i.e against 5 datasets.
 
 # Objectives
 
@@ -10,7 +10,10 @@ The target for this lab is for us to figure out how to do text classification wi
 # Methods
 
 
-first of all, i  am using 5 datasets here,  
+first of all, i have imported all the packages needed.Then created placeholders for input, output and dropout so to keep track of l2 regularisation loss.Then In many neural network libraries, there are 'embedding layers', like in Keras or Lasagne.Word embeddings provide a dense representation of words and their relative meanings.Word embeddings can be learned from text data and reused among projects. They can also be learned as part of fitting a neural network on text data.And for each layer created convolution and embedding layer so that it will make the explicit assumption that the inputs are images, which allows us to encode certain properties into the architecture. These then make the forward function more efficient to implement and vastly reduce the amount of parameters in the network.Then applied non linearity an done maxpooling over the outputs which is like  a sample-based discretization process. The objective is to down-sample an input representation (image, hidden-layer output matrix, etc.), reducing its dimensionality and allowing for assumptions to be made about features contained in the sub-regions binned.After that added dropout and presented the final scores and predictions,After that calculated accuracy and loss.
+
+
+   In the training data,I loaded the parameters,modeled the parameters and done the data preparation by loading the data,and build the vocabulary thereby dividing the training and testing data.plotted summaries like accuracy and loss.
 
 
 
@@ -18,22 +21,17 @@ first of all, i  am using 5 datasets here,
 # Workflow
 
 
-Preparing the data.
-Extracting the labels and feautures
-One hot encoding
-Splitting the data into training and testing.
-Construct a model.
-Prepare the model against training data
-Figure the accuracy of the model against testing information 
-The dataset I use for this lab is IRIS dataset from sklean. This dataset contains 3 one of a kind sorts of irises' petal and sepal length (more data on this dataset).
+->installed packages 
+->done embedding and maxpooling the outputs
+->in the training data loading the parameters 
+->building the vocabulary
+->dividing the datasets into testing and training dataset.
+->plotted summaries like accuracy and loss
 
 
-# Parameters
+# Datasets
 
-
-
-Number of execution: 120 (the size of the dataset)
-Learning rate for optimizer: 0.002
+used Iris data sets having 5 classes.
 
 
 # Evaluation
@@ -42,16 +40,7 @@ Learning rate for optimizer: 0.002
 
 loaded iris dataset ,and converted into dataframe
 
-To make the calculation more proficient, I push the features and labels into one hot encoder at that point encode the two features and labels  before I push them to the model. Thusly, it will accelerate the calculation time for the model and spare assets.
 
-I split the data into 80% of training data and 20% of testing data to test the accuracy. 
-
-I make a few factors here for building the logistic model and testing for precision of the model
-
-I create the loss function and optimizer for the logistic regression. The loss function will be use against labels and logts. The optimizer will use gradient descent to minimize the loss.
-
-
-Output will be
 
 
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture.PNG)
