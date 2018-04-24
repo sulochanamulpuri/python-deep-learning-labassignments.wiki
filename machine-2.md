@@ -43,15 +43,36 @@ loaded iris dataset ,and converted into dataframe
 
 
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/1.jpeg)
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture1.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.jpeg)
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture3.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/3.jpeg)
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/Capture4.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/4.jpeg)
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab1/docmentation/output.png)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.1.jpeg)
+
+
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.2.jpeg)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.3.jpeg)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.4.jpeg)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.5.jpeg)
+
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.6.jpeg)
+
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.7.jpeg)
+
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.8.jpeg)
+
+
 
 
 
