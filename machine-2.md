@@ -73,6 +73,19 @@ loaded iris dataset ,and converted into dataframe
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/2.8.jpeg)
 
 
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/output%202.1.1.jpeg)
+
+
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machinelab2/documentation/output%202.1.2.jpeg)
+
+
+
+
+
+
+
+
 
 
 
