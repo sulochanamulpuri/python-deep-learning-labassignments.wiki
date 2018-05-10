@@ -190,17 +190,17 @@ Graphs:
 i)cnn
  
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLACNN.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLACNN.png)
 
 ii)Rnn
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLARNN.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLARNN.png)
 
 
 
  
 
 For steps above 1000,
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLARNN1.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLARNN1.png)
  
 
 
@@ -208,13 +208,13 @@ For steps above 1000,
 
 iii)LSTM
 
- ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM.PNG)
+ ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM.png)
 
 
 Lstm above 1000 steps
 
 
-![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM1.PNG)
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM1.png)
 
  
 # Conclusion
