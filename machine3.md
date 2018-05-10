@@ -201,14 +201,18 @@ ii)Rnn
 
 For steps above 1000,
 ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLARNN1.png)
+
+
  
 
 
 
 
 iii)LSTM
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM.png)
 
- ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM.png)
+
+
 
 
 Lstm above 1000 steps
