@@ -144,7 +144,11 @@ Used mnist dataset.
 
 i)using cnn
 
- 
+ ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/CNN1.PNG)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/CNN2.PNG)
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/CNN3.PNG)
 
 
  
@@ -159,15 +163,24 @@ ii)using rnn
  
 
  
-
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/RNN1.PNG)
  
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/RNN2.PNG)
+
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/RNN3.PNG)
 
 
 iii)LSTM
 
 
- 
+ ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/LSTM1.PNG)
 
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/LSTM2.PNG)
+
+
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/LSTM3.PNG)
  
 
  
@@ -177,14 +190,17 @@ Graphs:
 i)cnn
  
 
-
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLACNN.PNG)
 
 ii)Rnn
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLARNN.PNG)
+
+
 
  
 
 For steps above 1000,
-
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLARNN1.PNG)
  
 
 
@@ -192,68 +208,13 @@ For steps above 1000,
 
 iii)LSTM
 
- 
+ ![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM.PNG)
 
 
 Lstm above 1000 steps
 
 
- 
-# Conclusion
-
-[https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/CNN1.PNG](1st)
-
-
- 
-
- 
-
- 
-
-
-ii)using rnn
-
- 
-
- 
-
- 
-
-
-iii)LSTM
-
-
- 
-
- 
-
- 
-Graphs:
-
-
-i)cnn
- 
-
-
-
-ii)Rnn
-
- 
-
-For steps above 1000,
-
- 
-
-
-
-
-iii)LSTM
-
- 
-
-
-Lstm above 1000 steps
-
+![1st](https://github.com/sulochanamulpuri/python-deep-learning-labassignments/blob/master/machnelab3/documentation/SLALSTM1.PNG)
 
  
 # Conclusion
